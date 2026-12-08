@@ -1,4 +1,4 @@
-# X-RAY SQUARED
+# X-RAY SQUARED #
 
 > ***Smarter X-Rays. Clearer AI Insights.***
 
