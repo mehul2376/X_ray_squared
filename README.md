@@ -1,6 +1,6 @@
 # X-RAY SQUARED
 
-> **Smarter X-Rays. Clearer AI Insights.**
+> ***Smarter X-Rays. Clearer AI Insights.***
 
 An academic AI-assisted chest X-ray screening platform with explainability
 (Grad-CAM), uncertainty awareness, workflow prioritization and
